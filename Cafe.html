@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lotus Cafe</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f8f5f1;
+      --primary: #6b4f3f;
+      --accent: #c89b3c;
+      --dark: #2b2b2b;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--dark);
+    }
+
+    header {
+      background: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+      color: var(--primary);
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .menu-card {
+      background: var(--white);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-card h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact {
+      background: var(--primary);
+      color: var(--white);
+      text-align: center;
+    }
+
+    footer {
+      background: #1f1f1f;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="hero">
+      <h1>Lotus Cafe</h1>
+      <p>Fresh • Calm • Crafted with Love</p>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="section-title">
+      <h2>About Us</h2>
+    </div>
+    <p>
+      Lotus Cafe is a peaceful escape for coffee lovers and food enthusiasts.
+      We believe in slow mornings, warm conversations, and handcrafted flavors.
+      Every cup and every plate is prepared with passion and quality ingredients.
+    </p>
+  </section>
+
+  <!-- MENU -->
+  <section>
+    <div class="section-title">
+      <h2>Our Menu</h2>
+    </div>
+
+    <div class="menu">
+      <div class="menu-card">
+        <h3>Cappuccino</h3>
+        <p>Rich espresso with steamed milk foam</p>
+        <p class="price">₹180</p>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cold Coffee</h3>
+        <p>Smooth, creamy & refreshing</p>
+        <p class="price">₹200</p>
+      </div>
+
+      <div class="menu-card">
+        <h3>Veg Sandwich</h3>
+        <p>Fresh veggies with house sauce</p>
+        <p class="price">₹150</p>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cheese Pasta</h3>
+        <p>Italian herbs & creamy cheese</p>
+        <p class="price">₹240</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <div class="section-title">
+      <h2>Visit Us</h2>
+    </div>
+    <p>📍 Your City, India</p>
+    <p>📞 +91 98765 43210</p>
+    <p>⏰ 9 AM – 10 PM</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Lotus Cafe. All rights reserved.
+  </footer>
+
+</body>
+</html>
